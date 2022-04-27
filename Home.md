@@ -44,6 +44,4 @@ NB: Fix the logo in the menus and as the first menu element.
 * Will feature major links
 * Must contain a link to the CSIR grant scheme.
 
-> FOOTER:
-* Must contain the copyright
-* Reduce the height of the footer and center the content.
+
